@@ -1,0 +1,8 @@
+{
+    "name": "pulumi-oci-js-update",
+    "main": "index.js",
+    "dependencies": {
+        "@pulumi/pulumi": "3.60.0",
+        "@pulumi/oci": "0.13.0"
+    }
+}
